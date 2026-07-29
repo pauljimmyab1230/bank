@@ -1,0 +1,35 @@
+const express = require('express');
+const router = express.Router();
+const authRoutes = require('./authRoutes');
+const sociosRoutes = require('./sociosRoutes');
+const usuariosRoutes = require('./usuariosRoutes');
+const aportesRoutes = require('./aportesRoutes');
+const prestamosRoutes = require('./prestamosRoutes');
+const cuotasRoutes = require('./cuotasRoutes');
+const pagosRoutes = require('./pagosRoutes');
+const gastosRoutes = require('./gastosRoutes');
+const movimientosRoutes = require('./movimientosRoutes');
+const reunionesRoutes = require('./reunionesRoutes');
+const asistenciaRoutes = require('./asistenciaRoutes');
+const actasRoutes = require('./actasRoutes');
+const configuracionRoutes = require('./configuracionRoutes');
+const reportesRoutes = require('./reportesRoutes');
+const pdfReportesRoutes = require('./pdfReportesRoutes');
+
+router.use('/auth', authRoutes);
+router.use('/socios', sociosRoutes);
+router.use('/usuarios', usuariosRoutes);
+router.use('/aportes', aportesRoutes);
+router.use('/prestamos', prestamosRoutes);
+router.use('/cuotas', cuotasRoutes);
+router.use('/pagos', pagosRoutes);
+router.use('/gastos', gastosRoutes);
+router.use('/movimientos', movimientosRoutes);
+router.use('/reuniones', reunionesRoutes);
+router.use('/asistencia', asistenciaRoutes);
+router.use('/actas', actasRoutes);
+router.use('/configuracion', configuracionRoutes);
+router.use('/reportes', reportesRoutes);
+router.use('/reportes/pdf', pdfReportesRoutes);
+
+module.exports = router;
